@@ -29,7 +29,7 @@ Drive chassis(
 //ZERO_TRACKER_NO_ODOM
 //ZERO_TRACKER_ODOM
 //TANK_ONE_FORWARD_ENCODER
-//TANK_ONE_FORWARD_ROTATION
+TANK_ONE_FORWARD_ROTATION,
 //TANK_ONE_SIDEWAYS_ENCODER
 //TANK_ONE_SIDEWAYS_ROTATION
 //TANK_TWO_ENCODER
@@ -38,7 +38,7 @@ Drive chassis(
 //HOLONOMIC_TWO_ROTATION
 //
 //Write it here:
-ZERO_TRACKER_NO_ODOM,
+// ZERO_TRACKER_NO_ODOM
 
 //Add the names of your Drive motors into the motor groups below, separated by commas, i.e. motor_group(Motor1,Motor2,Motor3).
 //You will input whatever motor names you chose when you configured your robot using the sidebar configurer, they don't have to be "Motor1" and "Motor2".
@@ -50,7 +50,7 @@ motor_group(LeftFront, LeftMiddle, LeftBack),
 motor_group(RightFront, RightMiddle, RightBack),
 
 //Specify the PORT NUMBER of your inertial sensor, in PORT format (i.e. "PORT1", not simply "1"):
-PORT19,
+PORT17,
 
 //Input your wheel diameter. (4" omnis are actually closer to 4.125"):
 3.25,
@@ -87,12 +87,12 @@ PORT3,     -PORT4,
 3,
 
 //Input the Forward Tracker diameter (reverse it to make the direction switch):
-2.75,
+2,
 
 //Input Forward Tracker center distance (a positive distance corresponds to a tracker on the right side of the robot, negative is left.)
 //For a zero tracker tank drive with odom, put the positive distance from the center of the robot to the right side of the drive.
 //This distance is in inches:
--2,
+0.375,
 
 //Input the Sideways Tracker Port, following the same steps as the Forward Tracker Port:
 1,

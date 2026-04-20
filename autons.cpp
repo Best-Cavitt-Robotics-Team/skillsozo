@@ -10,7 +10,7 @@
 
 void default_constants(){
   // Each constant set is in the form of (maxVoltage, kP, kI, kD, startI).
-  chassis.set_drive_constants(10, 1.5, 0, 10, 0);
+  chassis.set_drive_constants(10, 1.5, 0, 15, 0);//kd10//kp1.5
   chassis.set_heading_constants(6, .4, 0, 1, 0);
   chassis.set_turn_constants(12, .4, .03, 3, 15);
   chassis.set_swing_constants(12, .3, .001, 2, 15);
@@ -37,12 +37,12 @@ void odom_constants(){
 }
 
 void progskills(){
+  odom_constants();
   IntakeBottom.setVelocity(100, percent);  
   IntakeTop.setVelocity(100, percent);
+  middleGoal.set(true);
 
 
-  chassis.turn_to_angle(90);
-  wait(10000, msec);
   // drive towards loader, turn, put scraper down, drive into loader
   chassis.set_drive_exit_conditions(1.5, 300, 1500); //2000
   chassis.drive_distance(34, 0);
@@ -74,7 +74,7 @@ void progskills(){
   chassis.turn_to_angle(135);
   wait(50, msec);
   chassis.set_drive_exit_conditions(1.5, 300, 500); //2000
-  chassis.drive_distance(-12, 135);  //pev -9 mirror later
+  chassis.drive_distance(-14, 135);  //pev -9 mirror later
   wait(50, msec);
   chassis.set_turn_exit_conditions(1, 300, 500);
   chassis.set_swing_exit_conditions(1, 300, 500);
@@ -92,7 +92,7 @@ void progskills(){
   chassis.left_swing_to_angle(0);
   wait(50, msec);
   chassis.set_drive_exit_conditions(1.5, 300, 500); //2000
-  chassis.drive_distance(-7, 0);//prev -9
+  chassis.drive_distance(-8, 0);//prev -9
   wait(50, msec);
   chassis.turn_to_angle(-90);
   wait(50, msec);
@@ -115,7 +115,7 @@ void progskills(){
   wait(200, msec);
   chassis.set_drive_constants(4, 1.5, 0, 10, 0);
   chassis.set_drive_exit_conditions(1.5, 300, 1500); //1500
-  chassis.drive_distance(28.75, -88);//prev -90 degeress
+  chassis.drive_distance(30, -90);//prev -90 degeress
   // wait(50, msec);
   wait(1500, msec);
   chassis.set_drive_constants(5, 1.5, 0, 10, 0);
@@ -205,12 +205,12 @@ void progskills(){
   Scraper2.set(true);
   chassis.set_drive_constants(4, 1.5, 0, 10, 0);
   chassis.set_drive_exit_conditions(1.5, 300, 1500); //1500
-  chassis.drive_distance(28.75);//prev had angle of -270
+  chassis.drive_distance(30);//prev had angle of -270 and was 28.75
   wait(50, msec);
   wait(1500, msec);
   chassis.set_drive_constants(10, 1.5, 0, 10, 0);
   chassis.set_drive_exit_conditions(1.5, 300, 1500); //1000
-  chassis.turn_to_angle(87);
+  chassis.turn_to_angle(91);
   wait(50, msec);
   chassis.drive_distance(-29.25, 87);//prev had angle of -270
   wait(50, msec);
