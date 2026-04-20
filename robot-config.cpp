@@ -22,12 +22,12 @@ motor LeftMiddle = motor(PORT18, ratio6_1, false);
 motor LeftBack = motor(PORT20, ratio6_1, true); 
 
 motor IntakeBottom = motor(PORT1, ratio6_1, false);
-motor IntakeTop = motor(PORT10, ratio18_1, false);
+motor IntakeTop = motor(PORT10, ratio18_1, true);
 
 pneumatics Scraper1(Brain.ThreeWirePort.G);
 pneumatics Scraper2(Brain.ThreeWirePort.H);
 pneumatics Descore(Brain.ThreeWirePort.E);
-pneumatics BallStop(Brain.ThreeWirePort.F);
+pneumatics middleGoal(Brain.ThreeWirePort.F);
 pneumatics MidDescore(Brain.ThreeWirePort.D);
 //Add your devices below, and don't forget to do the same in robot-config.h:
 
